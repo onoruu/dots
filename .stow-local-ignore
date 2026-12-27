@@ -1,0 +1,7 @@
+# Ignore version control and editor files
+\.git
+\.gitignore
+.+~        # emacs backups
+^/README.* # top-level READMEs only
+
+Brewfile
