@@ -19,10 +19,14 @@ brew "fish"
 brew "fzf"
 # Command-line downloader for image-hosting site galleries and collections
 brew "gallery-dl"
+# Language server for the Go language
+brew "gopls"
 # Grammar Checker for Developers
 brew "harper"
 # Simple terminal UI for git commands
 brew "lazygit"
+# Language Server for the Lua language
+brew "lua-language-server"
 # Nice to use pager for humans
 brew "moor"
 # Media player based on MPlayer and mplayer2
@@ -37,6 +41,8 @@ brew "nicotine-plus"
 brew "ripgrep"
 # AI coding agent, built for the terminal
 brew "opencode"
+# Experimental Rust compiler front-end for IDEs
+brew "rust-analyzer"
 # Cross-shell prompt for astronauts
 brew "starship"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
@@ -45,6 +51,8 @@ brew "stow"
 brew "syncthing", restart_service: :changed
 # Easiest, most secure way to use WireGuard and 2FA
 brew "tailscale"
+# Services for Typst
+brew "tinymist"
 # Terminal multiplexer
 brew "tmux"
 # Command-line unarchiving tools supporting multiple formats
@@ -87,3 +95,5 @@ cask "steam"
 cask "vesktop"
 # Menu bar toolkit with keep-awake, system monitor and volume mixer
 cask "vorssaint"
+# Multiplayer code editor
+cask "zed"
