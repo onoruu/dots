@@ -1,0 +1,3 @@
+#shell function to cd to cwd on quit lives in ~/.config/fish/functions/y.fish
+[mgr]
+show_hidden = true
