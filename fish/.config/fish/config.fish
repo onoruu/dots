@@ -6,6 +6,7 @@ if status is-interactive
 end
 
 set -gx EDITOR nvim
+alias notes="cd ~/Documents/obsidian && nvim"
 alias cd="z"
 alias ls="eza"
 alias oc="opencode"
